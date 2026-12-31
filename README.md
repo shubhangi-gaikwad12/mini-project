@@ -1,2 +1,0 @@
-# mini-project
-CareLink socialspark
